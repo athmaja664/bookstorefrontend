@@ -11,15 +11,15 @@ function BookStoreFooter() {
           <p className='ps-10 pt-5 text-justify'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, quam. Eveniet minus perspiciatis, hic totam nihil non quisquam rem pariatur eius aperiam mollitia, voluptatibus voluptatum consequuntur praesentium asperiores necessitatibus dolorum.</p>
         </div>
         <div className='w-1/2'>
-          <h1 className='font-semibold text-xl text-center pt-10'>NEWSLETTER</h1>
-          <p className='ps-35 pt-5 text-justify'>Stay updated with our latest trends</p>
-          <div className="bg-white rounded-full py-2 mt-5 m-10 px-10 w-60 hover:shadow-lg transition-shadow duration-300 mx-auto">
-            <input
+          {/* <h1 className='font-semibold text-xl text-center pt-10'>NEWSLETTER</h1>
+          <p className='ps-35 pt-5 text-justify'>Stay updated with our latest trends</p> */}
+          {/* <div className="bg-white rounded-full py-2 mt-5 m-10 px-10 w-60 hover:shadow-lg transition-shadow duration-300 mx-auto"> */}
+            {/* <input
               type="email"
               placeholder="Email"
               className="w-full bg-transparent outline-none border-none px-2"
-            />
-          </div>
+            /> */}
+          {/* </div> */}
 
         </div>
         <div className='w-1/2'>

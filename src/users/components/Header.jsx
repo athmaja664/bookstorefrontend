@@ -91,7 +91,7 @@ const [userData,setUserData]=useState({})
         </NavbarLink>
         <NavbarLink  className='dark:text-black'  href="allBooks">
         Books  </NavbarLink>
-        <NavbarLink  className='dark:text-black'  href="careers">Careers</NavbarLink>
+        {/* <NavbarLink  className='dark:text-black'  href="careers">Careers</NavbarLink> */}
         <NavbarLink  className='dark:text-black'  href="contact">Contact</NavbarLink>
       </NavbarCollapse>
       </div>

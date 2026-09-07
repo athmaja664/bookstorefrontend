@@ -6,7 +6,7 @@ import { useState } from 'react';
 import { registerUserAPI } from '../services/allAPI.JS';
 import { useNavigate } from "react-router-dom";
 import { loginUserAPI } from '../services/allAPI.JS';
- import { ToastContainer, toast ,Bounce} from 'react-toastify';
+import { ToastContainer, toast ,Bounce} from 'react-toastify';
 import { GoogleLogin } from '@react-oauth/google';
 import {jwtDecode} from 'jwt-decode'
 import { GoogleloginUserAPI } from '../services/allAPI.JS';
