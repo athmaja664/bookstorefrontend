@@ -1,7 +1,7 @@
 import './App.css'
 import { Route, Router, Routes } from 'react-router-dom'
 import AllBooks from "./users/pages/AllBooks";
-import PageNotFound from './pages/PagenotFound';
+
 import Home from './users/pages/Home';
 import Auth from './pages/Auth';
 import Careers from './users/pages/Careers';
@@ -16,6 +16,8 @@ import AdminCareers from './admin/pages/AdminCareers'
 import AdminSettings from './admin/pages/AdminSettings'
 import AdminBooks from './admin/pages/AdminBooks'
 import AdminHome from './admin/pages/AdminHome';
+import PagenotFound from './pages/PagenotFound';
+
 
 function App() {
   const [isLoading,setIsLoading]=useState(false)
@@ -37,7 +39,7 @@ function App() {
         <Route path='careers' element={<Careers/>}/>
         <Route path='contact' element={<Contact/>}/>
         <Route path='profile' element={<Profile/>}/>
-        <Route path='*' element={<PageNotFound/>}/>
+        <Route path='*' element={<PagenotFound/>}/>
         <Route path='/admin-books' element={<AdminBooks />} />
         <Route path='/admin-career' element={<AdminCareers />} />
         <Route path='/admin-settings' element={<AdminSettings />} />
